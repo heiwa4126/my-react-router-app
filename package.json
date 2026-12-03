@@ -9,7 +9,8 @@
 		"typecheck": "react-router typegen && tsc",
 		"format": "oxfmt",
 		"lint": "oxlint",
-		"check": "oxfmt && oxlint --fix"
+		"check": "oxfmt && oxlint --fix",
+		"lint-tsc": "tsc --noEmit"
 	},
 	"dependencies": {
 		"@react-router/node": "^8.5.2",
